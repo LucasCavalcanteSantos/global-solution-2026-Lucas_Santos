@@ -1,0 +1,32 @@
+modulo,status
+suporte_vida,1
+energia,1
+comunicacao,0
+habitat,1
+laboratorio,1
+armazenamento,1
+
+horario,geracao_kWh,consumo_kWh,reserva_pct
+06:00,45,38,82
+09:00,50,42,80
+12:00,55,60,72
+15:00,48,65,58
+18:00,20,70,38
+21:00,5,72,22
+
+variavel,valor,unidade
+temperatura_interna,22.5,Celsius
+temperatura_externa,-120.0,Celsius
+radiacao,3.8,mSv/h
+qualidade_comunicacao,0,binario
+velocidade_orbital,7.66,km/s
+
+evento,horario,descricao
+ALERTA,08:15,Radiacao acima do limiar de 2.5 mSv/h
+REINICIO,10:30,Modulo de comunicacao reiniciado sem sucesso
+FALHA_SENSOR,11:45,Sensor de temperatura externa retornou valor nulo
+ALERTA,13:00,Consumo energetico superior a geracao solar
+MODO_ECONOMIA,15:20,Sistema entrou em modo de economia de energia
+CRITICO,18:00,Reserva energetica abaixo de 40%
+ALERTA,19:30,Comunicacao com Terra interrompida ha 9 horas
+CRITICO,21:00,Reserva energetica em 22% - risco de apagao
